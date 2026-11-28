@@ -1,0 +1,29 @@
+[
+  {
+    "bill_id": "119hr7148",
+    "score": 5,
+    "reason": "Omnibus appropriations bill with high probability of containing fiscal bleed, rider-based regulatory captures, and entitlement erosion across multiple agencies. Consolidated acts are primary vector for lobbyist-drafted carve-outs buried in thousand-page language.",
+    "vectors": [
+      "Fiscal bleed via discretionary/mandatory spending redirects",
+      "Rider-based regulatory capture (defense, HHS, Interior typical sites)",
+      "Entitlement erosion in SNAP/Medicaid/CHIP reconciliation language",
+      "Defense/DHS emergency supplemental mechanics",
+      "Geographic appropriations targeting unnamed constituencies"
+    ],
+    "title": "Consolidated Appropriations Act, 2026",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/7148"
+  },
+  {
+    "bill_id": "119hr7147",
+    "score": 5,
+    "reason": "Continuing appropriations bill with DHS scope\u2014classic vector for fiscal bleed, emergency supplemental mechanics, and buried riders. No summary provided amplifies risk; hidden payload likely obscured in technical/appropriations language.",
+    "vectors": [
+      "Defense/DHS smokescreen: emergency-style CR language used to bypass standard appropriations scrutiny",
+      "Fiscal bleed: CR mechanics enable debt-limit gaming and TGA flow redirection",
+      "Regulatory capture: DHS carve-outs and exemptions typically embedded in appropriations riders",
+      "Hidden riders: absence of summary flags possible entitlement or market-access exploits in fine print"
+    ],
+    "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/7147"
+  }
+]
