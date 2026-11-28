@@ -19,7 +19,9 @@ gap between voters and elected officials visible, bill by bill.
 Boule was renamed from **The Policy Prowler**. The project moved from a financial-analysis
 model to a public real-time proxy voting machine. The Congress.gov ingestion pipeline carries
 forward as the substrate; the financial-audit framing is retired and preserved as historical
-work under `research/audits/` and `articles/published/`. The voting layer is not built yet.
+work under `research/audits/` and `articles/published/`. The voting layer is built — the
+ballot box, device-scoped identity, and the installable PWA; the published ledger and the
+public deploy remain (see `ROADMAP.md`).
 
 ## Directory Structure
 - `data/bills/`          — Raw bill text, amendments, diffs
