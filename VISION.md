@@ -200,7 +200,7 @@ Three pieces:
 ```
 
 - **Stack:** plain HTML/CSS/JS, a small Python API, **SQLite** to start, one domain.
-- **Hosting:** phase 1 on `mbp9` (ours, free, testable). Phase 2 moves the *identical* stack to
+- **Hosting:** phase 1 on our own host (free, testable). Phase 2 moves the *identical* stack to
   one rented VPS when strangers need to vote. Design for portability; do not build the cloud
   version yet.
 - The whole thing would run on a Raspberry Pi. That is a feature.

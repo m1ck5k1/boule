@@ -44,8 +44,9 @@ voting machine**.
   pipeline that tells the system which bills exist and where they sit in the process.
 - **Retired:** the financial-audit framing. The former audits and dispatches are preserved
   under `research/audits/` and `articles/published/` as historical work.
-- **Not built yet:** the voting layer itself. It is to be developed on a branch and hosted
-  on `mbp9`.
+- **Built:** the voting layer — the ballot box (S3), device-scoped identity (S5), and the
+  installable PWA (S6). What remains toward a public launch is the published ledger (S7) and
+  finishing the deploy (S8); see `ROADMAP.md`.
 
 ---
 
@@ -132,7 +133,7 @@ cp .env.example .env
 pip install anthropic requests pyaml
 ```
 
-> `AIRTABLE_PAT` is the canonical Airtable variable (matches vault-watcher and the GitHub
+> `AIRTABLE_PAT` is the canonical Airtable variable (matching the GitHub
 > Actions secret). `AIRTABLE_API_KEY` is accepted as a backward-compatible fallback.
 
 ---

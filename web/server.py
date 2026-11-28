@@ -115,7 +115,7 @@ class Handler(BaseHTTPRequestHandler):
         # CORRECTION: the file IS in WAL mode. An earlier note here claimed it had
         # to be non-WAL to avoid needing the -shm file. That was wrong -- this
         # connection has read a WAL database happily since S3, verified against the
-        # live file on mbp9. Kept rather than deleted, because the wrong version was
+        # live file. Kept rather than deleted, because the wrong version was
         # load-bearing for a while and future-selves should see it corrected.
         con = sqlite3.connect(f"file:{self.db_path}?mode=ro", uri=True)
         con.row_factory = sqlite3.Row

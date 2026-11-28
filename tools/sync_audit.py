@@ -36,8 +36,10 @@ import re
 import requests
 
 # ── Airtable config ──────────────────────────────────────────────────────────
-BASE_ID   = "appA8bFOOAw72AZ24"
-TABLE_ID  = "tbl92R4P97QrUZvFE"
+# Identifiers are deployment configuration, not source. Set AIRTABLE_BASE_ID and
+# AIRTABLE_TABLE_ID in the environment (or .env) — see .env.example. Never commit them.
+BASE_ID   = os.environ.get("AIRTABLE_BASE_ID", "")
+TABLE_ID  = os.environ.get("AIRTABLE_TABLE_ID", "")
 API_URL   = f"https://api.airtable.com/v0/{BASE_ID}/{TABLE_ID}"
 
 # Field IDs (Audits table)
@@ -167,7 +169,7 @@ def main():
         sys.exit(f"File not found: {audit_path}")
 
     load_dotenv()
-    # Canonical Airtable var is AIRTABLE_PAT (matches vault-watcher + GH secret);
+    # Canonical Airtable var is AIRTABLE_PAT (matches the GitHub Actions secret);
     # AIRTABLE_API_KEY kept as backward-compat fallback during the single-token
     # consolidation. One token, one name, one location.
     api_key = os.environ.get("AIRTABLE_PAT") or os.environ.get("AIRTABLE_API_KEY")

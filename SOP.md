@@ -4,7 +4,8 @@
 Boule is a general-public, real-time proxy voting machine for legislation. It mirrors the US
 legislative process from the Congress.gov APIs and opens each bill to a public vote running in
 tandem with the official one. The Congress.gov ingestion pipeline below is the current
-operational backbone; the voting layer is not built yet (target host: `mbp9`).
+operational backbone; the voting layer is built (ballot box, device-scoped identity, installable
+PWA), and the remaining work toward a public launch is tracked in `ROADMAP.md`.
 
 ## 1.0 THE CITATION PROTOCOL (Open Ledger)
 - **Zero-Trust Rule:** Every fact, dollar amount, and vote count must be followed by a source.
@@ -23,9 +24,5 @@ operational backbone; the voting layer is not built yet (target host: `mbp9`).
 - **Step 4: Audit.** (Historical desk) Forensics on a bill of interest → `research/audits`.
 - **Step 5: Sync.** Push the record to institutional memory (Airtable) via
   `tools/sync_audit.py <file>`. Requires `AIRTABLE_PAT` in `.env` (`AIRTABLE_API_KEY` accepted as fallback).
-- **Step 6: Converge.** (Inherited) If a record touches silver/CFTC/COMEX vault mechanics,
-  check `VaultWatcher_Alerts` and, on a match, write a `convergence_events`
-  record per the Cross-Desk Convergence Protocol in CLAUDE.md.
-
 ## 3.0 DATA VISUALIZATION
 - **LaTeX Tables:** Use for budget/table comparisons to ensure 3-decimal precision and Substack compatibility.

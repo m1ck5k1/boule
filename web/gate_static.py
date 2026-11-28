@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import os
 import re
 import sqlite3
 import subprocess
@@ -105,7 +106,11 @@ def main() -> int:
           + (f"; missing {sorted(missing)}" if missing else ""))
 
     # 5. NO LEAK
-    leaks = [t for t in ("127.0.0.1", "localhost", "100.109.45.107", "file://") if t in built]
+    # The private origin is supplied via env (TAILNET_ORIGIN_IP) so the repo does not carry
+    # the host's address; localhost / file:// are always checked.
+    private = os.environ.get("TAILNET_ORIGIN_IP", "")
+    needles = ["127.0.0.1", "localhost", "file://"] + ([private] if private else [])
+    leaks = [t for t in needles if t in built]
     check("NO LEAK", not leaks, "clean" if not leaks else f"found {leaks}")
 
     passed = sum(1 for _, ok, _ in RESULTS if ok)

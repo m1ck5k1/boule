@@ -60,28 +60,14 @@ Audit IDs follow the pattern: `AUD-YYMMDD-SUBJECT` (embedded in front-matter of 
 - **No CBO cost-estimate endpoint** — fiscal data comes from `cbo.gov`.
 
 ## Institutional Memory (Airtable)
-Access via the Airtable MCP tools available in this Claude Code session.
-- **Base ID:** `appA8bFOOAw72AZ24` (shared with TheVaultWatcher)
-- **Audits table ID:** `tbl92R4P97QrUZvFE`
-- **Bills table ID:** `tbl4eVGyE4Kc1ZqRt` — tracked legislation
-- **VaultWatcher_Alerts table ID:** `tblxnMKuEGpAsB3m3` — VaultWatcher alerts (read-only from this desk)
-- **convergence_events table ID:** `tblSf6ZOr0qHTbuD0` — joint intelligence log
-
-To sync a record: run `tools/sync_audit.py <file_path>`. Requires `AIRTABLE_PAT` in `.env`
-(`AIRTABLE_API_KEY` accepted as fallback).
-
-### Cross-Desk Convergence Protocol (inherited, Policy Prowler era)
-When a record involves silver market mechanics, CFTC exemptions, COMEX delivery rules,
-Treasury precious-metal rulemaking, or sanctions affecting SGE settlement:
-1. Check `VaultWatcher_Alerts` for active alerts in the same date window
-2. If a matching market signal exists, create a `convergence_events` record
-3. The `Audits` table shows linked convergence events via back-link field `fldBYESGlKg7LQ2xx`
-
-Note: The IDs in the original GEMINI.md (`76526270-...`, `2f9416d1-...`) were NotebookLM
-source IDs, not Airtable. They are no longer relevant.
+The ingestion pipeline can sync a record to an Airtable base with
+`tools/sync_audit.py <file_path>`. Credentials and the base/table identifiers are deployment
+configuration — supplied via environment variables (`AIRTABLE_PAT`, `AIRTABLE_BASE_ID`,
+`AIRTABLE_TABLE_ID`; `AIRTABLE_API_KEY` is accepted as a backward-compatible fallback) and are
+never committed.
 
 ## Session Context
-Historical legislative intel lives in `prowler_intel_feb26.md`.
+Historical legislative intel lives in `archive/legislative_intel_2026-02.md`.
 
 ## Research Index
 Historical audits and published articles are registered in `RESEARCH_INDEX.md`.
