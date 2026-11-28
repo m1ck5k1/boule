@@ -230,8 +230,9 @@ for this. And the ledger is public, so stuffing is visible rather than hidden.
 
 **The joke undercuts the seriousness.**
 *Mitigation:* `Boule Schit` is a **social-register handle only.** It never appears in a data
-release byline, in a citation, or in the product masthead. The joke is a footnote in the
-product and a banner on the poster — never both at once.
+release byline, in a citation, or anywhere the product renders — it is retired from the page
+and kept in the repo as an easter-egg. The loud register (a poster, a QR card, social) may
+carry it; the product never does.
 
 **We promote a number we later correct.**
 *Mitigation:* publish corrections on the front page rather than quietly. A corrected
