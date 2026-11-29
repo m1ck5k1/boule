@@ -1,0 +1,30 @@
+[
+  {
+    "bill_id": "119hr7148",
+    "score": 5,
+    "reason": "Omnibus appropriations act\u2014maximum fiscal opacity surface. Consolidation mechanics historically used to bury regulatory capture, carve-outs, and entitlement riders. Without summary, kernel audit required across all six Prowler lenses.",
+    "vectors": [
+      "fiscal_bleed: omnibus structure masks line-item deficit acceleration",
+      "regulatory_capture: consolidated bills pack exemptions across agencies",
+      "entitlement_erosion: reconciliation riders embedded in appropriations",
+      "defense_dhs_smokescreen: emergency/supplemental language likely present",
+      "market_access_exploits: sector carve-outs buried in rider text",
+      "geographic_tells: constituency-specific funding language obscured by scale"
+    ],
+    "title": "Consolidated Appropriations Act, 2026",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/7148"
+  },
+  {
+    "bill_id": "119hr7147",
+    "score": 5,
+    "reason": "Continuing appropriations bill with 'Further Additional' language signals potential emergency supplemental mechanics to bypass normal CBO review. DHS framing historically masks fiscal transfers, regulatory exemptions, and carve-outs for contractor access.",
+    "vectors": [
+      "Defense/DHS smokescreen: emergency CR language obscures true fiscal payload",
+      "Fiscal bleed: 'Further Additional' suggests deficit spending mechanics outside standard appropriations process",
+      "Market-access exploit: DHS funding vehicles frequently contain sole-source procurement carve-outs",
+      "Regulatory capture: DHS bills routinely embed exemptions from procurement/hiring rules for specific vendors"
+    ],
+    "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/7147"
+  }
+]
