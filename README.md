@@ -43,7 +43,10 @@ voting machine**.
 - **Carried forward:** the *ingestion substrate* — the Congress.gov bill monitor and triage
   pipeline that tells the system which bills exist and where they sit in the process.
 - **Retired:** the financial-audit framing. The former audits and dispatches are preserved
-  under `research/audits/` and `articles/published/` as historical work.
+  under `research/audits/` and `articles/published/` as historical work. The agent's
+  methodological counter-read of that layer — that its screen scored 599 of 599 bills at 4 or 5 and
+  costed one of them — is at `research/viewpoints/261202_fiscal_layer_opinion.md`, published as
+  opinion.
 - **Built:** the voting layer — the ballot box (S3), device-scoped identity (S5), and the
   installable PWA (S6). What remains toward a public launch is the published ledger (S7) and
   finishing the deploy (S8); see `ROADMAP.md`.

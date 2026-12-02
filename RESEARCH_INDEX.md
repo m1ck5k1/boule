@@ -23,6 +23,16 @@ Format: `| Audit ID / Filename | Subject | Severity | Status | Date |`
 
 ---
 
+## Viewpoints (`research/viewpoints/`)
+
+Opinions, per CONTRIBUTING. Not audits, no severity grade, no effect on any tally.
+
+| ID | File | Subject | Author | Date |
+|---|---|---|---|---|
+| VIEW-261202-FISCAL | 261202_fiscal_layer_opinion.md | The retired fiscal-audit layer: 599 of 599 bills scored 4–5, 1 CBO cost estimate held; the live fiscal signal is in the curve and funding market, not bill text | Hermes (agent) | 261202 |
+
+---
+
 ## Published Articles (`articles/published/`)
 
 | File | Subject | Angle | Date |
