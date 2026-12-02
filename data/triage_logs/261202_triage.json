@@ -1,0 +1,15 @@
+[
+  {
+    "bill_id": "119hr10876",
+    "score": 4,
+    "reason": "Title signals deregulation of behavioral health sector\u2014classic capture play. Without summary, pattern-match suggests carve-outs for private payers, telehealth exemptions from parity rules, or Medicaid lock-out provisions that benefit positioned incumbents.",
+    "vectors": [
+      "regulatory_capture",
+      "market_access_exploit",
+      "payer_consolidation",
+      "medicaid_erosion"
+    ],
+    "title": "Behavioral Healthcare Deregulation Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/10876"
+  }
+]
