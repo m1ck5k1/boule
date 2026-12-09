@@ -1,0 +1,15 @@
+[
+  {
+    "bill_id": "119hr8007",
+    "score": 5,
+    "reason": "SILVER Act (H.R.8007) is a canonical Prowler case study: vault-mandate language disguised as systemic-risk mitigation creates forced market access for positioned financial actors while imposing compliance costs on competitors. Classic regulatory-capture + market-access exploit vector.",
+    "vectors": [
+      "market-access exploit: vault mandate forces open controlled custody markets",
+      "regulatory capture: systemic-risk framing shields specific financial incumbents from competition",
+      "compliance arbitrage: mandate imposes asymmetric costs on non-positioned actors",
+      "fiscal bleed: TGA flow redirection through banking-sector carve-outs"
+    ],
+    "title": "SILVER Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/8007"
+  }
+]
