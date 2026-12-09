@@ -10,7 +10,11 @@
 
 ---
 
-# Boule
+# Boule Schit: Detector
+
+> **Boule** /ˈbuːli/ — n. the council that prepared the motions. **Schit** /ˈʃɪt/ — n. what
+> became of them. **Detector** /dɪˈtɛktə/ — n. one that detects; chiefly, what was never
+> hidden.
 
 > *A general-public, real-time proxy voting machine for legislation.*
 > *Every bill, voted in tandem with the real congressional process.*
@@ -195,6 +199,47 @@ the joke remains a footnote in the product.
 *What the decision turned on:* not that the definition reads badly — as a definition of this
 project it reads rather well — but that the product's register is **legible first**, and a name
 is not the place to make the argument. The argument is the gap.
+
+---
+
+### 2026-12-09 — the definition was promoted to the masthead, at the owner's instruction
+
+The 2026-11-18 decision above is reversed deliberately, not quietly — and so is the
+2026-11-28 decision that retired the joke from the product entirely, which is why the served
+pages carry it again. The wordmark becomes
+
+> **Boule Schit: Detector**
+> *Boule* /ˈbuːli/ — n. the council that prepared the motions. *Schit* /ˈʃɪt/ — n. what
+> became of them. *Detector* /dɪˈtɛktə/ — n. one that detects; chiefly, what was never hidden.
+
+Line 1 is the name, written exactly so: three words, one colon. Line 2 is the definition,
+directly beneath, one clause per word.
+
+**What changed in the rule.** `DESIGN.md` §1 previously held that the definition was *never
+explained, never coloured, never set apart* — a footnote in the product, a banner on the
+poster, never both. That rule governed a project named `boule`. This project is now named
+`Boule Schit: Detector`, so the definition is not a wink beside the name; it *is* the name's
+second line.
+
+**What did not change, and why the joke still keeps a straight face.** The definition is set
+in the ordinary body-small type, in the body colour, with no italics, no colour, no rule above
+it, and the page never acknowledges it. The parody is carried by the wording — *chiefly, what
+was never hidden* — and never by the styling. A joke that is styled is a novelty; this one is
+set as a dictionary entry and left alone.
+
+**What did not change at all.** Repo, URL, package and module names stay `boule`. The tagline
+stays *"A second tally that runs beside the real one, so the gap becomes visible."* The long
+name is what the project is called; `boule` is what it is registered and imported as.
+
+**Scope of the rename, for a future reader.** Applied to the served product
+(`web/render.py` masthead and footer), the PWA manifest, the privacy policy lede, and the
+document headers of `README.md`, `VISION.md` and `DESIGN.md`. The mockups under `design/`
+retain the pre-rename wordmark deliberately — they are the design record of what was built
+on 2026-11-18, not live artefacts.
+
+*What the reversal turned on:* the owner's judgement that the project has evolved past a name
+whose joke had to be hidden. The 2026-11-18 reasoning — legible first, the argument is the
+gap — is not refuted by this; it is outweighed.
 
 ---
 
