@@ -1,6 +1,6 @@
 {
-  "name": "Boule",
-  "short_name": "Boule",
+  "name": "Boule Schit: Detector",
+  "short_name": "Boule Schit",
   "description": "A second tally that runs beside the real one, so the gap becomes visible.",
   "lang": "en-GB",
   "start_url": ".",

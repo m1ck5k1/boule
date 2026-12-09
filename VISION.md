@@ -1,6 +1,6 @@
-# Boule — Vision
+# Boule Schit: Detector — Vision
 
-> **Boule is a second tally that runs beside the real one, so the gap becomes visible.**
+> **Boule Schit: Detector is a second tally that runs beside the real one, so the gap becomes visible.**
 
 This is the north star. If a future decision contradicts this document, one of the two is
 wrong — decide which, deliberately.

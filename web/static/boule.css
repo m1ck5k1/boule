@@ -58,7 +58,7 @@ h1.wordmark{
   color:var(--ink-2); margin-left:7px; vertical-align:2px; white-space:nowrap;
 }
 .masthead .tag{
-  grid-column:1 / -1; grid-row:2;
+  grid-column:1 / -1; grid-row:3;
   font-size:11.5px; color:var(--ink-2); letter-spacing:.02em; line-height:1.35; margin:0;
 }
 .signin{
@@ -240,8 +240,9 @@ h1.wordmark{
 @media (max-width:600px){
   :root{ --gap:18px; }
   .masthead{ gap:4px 12px; padding:12px var(--gap) 10px; }
-  h1.wordmark{ font-size:20px; letter-spacing:.26em; }
-  .wordmark .pron{ font-size:11px; margin-left:5px; }
+  h1.wordmark{ font-size:16px; letter-spacing:.14em; }
+  .wordmark .pron{ font-size:11px; margin-left:4px; }
+  .masthead .aka{ font-size:11px; line-height:1.4; }
   .masthead .tag{ font-size:11.5px; }
   .bill-title{ font-size:17px; }
   .trow{ grid-template-columns:64px 1fr 54px; gap:10px; }
@@ -330,5 +331,10 @@ h1.wordmark{
 }
 .single .back a:hover{ color:var(--ink); }
 
-/* ---- the aside (DESIGN.md §1, the naming rule) was retired from the page 2026-11-28;
-   the joke now lives in the repo only. ---- */
+/* ---- the definitions line (DESIGN.md §1, the naming rule): the wordmark's second
+   line, same register as everything else, no colour, and it never touches the
+   tallies or the gap. */
+.aka{ margin:6px 0 0; font-size:11.5px; color:var(--ink-2); }
+.aka b{ color:var(--ink); }
+.masthead .aka{ grid-column:1 / -1; grid-row:2; }
+.note .aka{ display:block; margin-top:8px; }

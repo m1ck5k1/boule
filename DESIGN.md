@@ -1,4 +1,4 @@
-# Boule — Design System
+# Boule Schit: Detector — Design System
 
 > **Look like the document, not the brochure.**
 
@@ -15,25 +15,38 @@ If yes, the design is inside the system. If no, it has drifted back toward the b
 
 ### The naming rule — the joke keeps a straight face
 
-> **Boule is also known as Boule Schit. It is never explained, never coloured, never set apart.**
+> **The name is `Boule Schit: Detector`, written exactly so: three words, one colon.**
 
-**Retired from the page, 2026-11-28.** The joke no longer appears anywhere the product
-renders — not the masthead, not the footer, not the bill page. It survives as an easter-egg in
-the repo alone: this rule, and the decision record in `README.md` under Moments.
+**Retired from the page 2026-11-28; restored to it 2026-12-09 at the owner's instruction.**
+Between those dates the joke appeared nowhere the product rendered — not the masthead, not the
+footer, not the bill page — and survived as a repo easter-egg only. That is no longer the rule,
+and neither is the 2026-11-18 rule it replaced.
 
-- **British irony is structural, not announced.** The words are laid out in the same
-  register as everything else, and the page never acknowledges them. A joke that is
-  labelled, or set in a different typeface, or winked at, is not British — it is a novelty.
+- **Line 1 is the name.** `BOULE SCHIT: DETECTOR` — letterspaced caps, one wordmark, no
+  pronunciation inside it. The colon is part of the wordmark and is never dropped.
+- **Line 2 is the definition, directly underneath, each word in turn.** In the product it
+  reads: *Boule /ˈbuːli/ — n. the council that prepared the motions. Schit /ˈʃɪt/ — n. what
+  became of them. Detector /dɪˈtɛktə/ — n. one that detects; chiefly, what was never
+  hidden.* One clause per word, in the same register as the rest of the page.
+- **British irony is structural, not announced.** The definition line is set in the ordinary
+  body-small type, in the body colour, with no italics, no colour, no rule above it, and no
+  acknowledgment anywhere on the page. A joke that is styled is not British — it is a
+  novelty. The parody lives in the wording, never in the type.
 - **It never touches the numbers.** Not the vote button, not the tallies, not the gap.
-  Decorating the legible register is how civic-tech funk fails. The joke lives *around*
-  the data, never on it.
-- **The name does not change.** Repo, URL and wordmark stay `boule` — this is what the
-  trade calls it, not what it is registered as.
-- **The LOUD register may shout it.** On a poster, a QR card or social it may be the
-  headline, larger than the wordmark. The product no longer carries it at all.
+  Decorating the legible register is how civic-tech funk fails. The joke lives *around* the
+  data, never on it.
+- **The short handle does not change.** Repo, URL, package and module names stay `boule`,
+  and the tagline stays *"A second tally that runs beside the real one, so the gap becomes
+  visible."* The long name is what the project is called, not what it is registered as.
+- **The LOUD register may shout it.** On a poster, a QR card or social the name may be the
+  headline, larger than the wordmark in the product.
 
-*Tested 2026-11-18: the definition was proposed as the wordmark and reverted against this
-rule. Marker kept in `README.md`, under Moments. Retired from the product 2026-11-28.*
+*Revised 2026-12-09 at the owner's instruction: the definition is promoted from footnote to
+the wordmark's second line, and the name becomes `Boule Schit: Detector`. This reverses the
+2026-11-18 revert *and* the 2026-11-28 retirement from the page. Neither earlier rule — "never
+explained, never set apart", then "not in the product at all" — governs the masthead now; the
+straight face is kept by putting the parodies in the prose rather than in the styling. The
+2026-11-18 decision is recorded in `README.md` under Moments.*
 
 ---
 
@@ -98,13 +111,16 @@ the chamber tints darken to `#1D2933` / `#2C2818`.
   do not align column-to-column, the gap is unreadable. This is product, not style.
 - **Mono** (`ui-monospace, "SF Mono", Menlo, monospace`) for bill identifiers and raw counts.
 - **Letterspaced caps** (`0.14em`) for labels and states — form language, not UI language.
-- **The wordmark carries a dictionary gloss.** `BOULE /ˈbuːli/` — the pronunciation of the
-  *ancient-Greek council* sense, which is the sense the project is named after. Note the
-  homographs: /buːl/ ("BOOL") is the gem/pétanque word and is **wrong** here; Modern Greek
-  is *Vouli* (βουλή). The gloss resets the wordmark's caps and letterspacing, and is
-  `aria-hidden` — IPA helps the eye, and a screen reader would read it as punctuation soup.
-- **The masthead is always two lines:** wordmark + gloss on line 1 with sign-in pushed right,
-  the tagline on line 2.
+- **The wordmark carries no gloss of its own.** `BOULE SCHIT: DETECTOR` — the colon is part
+  of it. Each word's pronunciation sits with that word's definition on line 2, not beside
+  the wordmark. Note the homographs: /buːl/ ("BOOL") is the gem/pétanque word and is **wrong**
+  here — *boule* is /ˈbuːli/, the ancient-Greek council sense; Modern Greek is *Vouli*
+  (βουλή). The definition line resets the wordmark's caps and letterspacing, and the
+  pronunciation spans are `aria-hidden` — IPA helps the eye, and a screen reader would read
+  it as punctuation soup.
+- **The masthead is always three lines:** the wordmark on line 1, the definition line
+  immediately beneath it on line 2, the tagline on line 3 — with sign-in, when it exists,
+  pushed right on line 1.
 - **No icons.** Hierarchy comes from scale, weight, and rules.
 
 ### The reading stack — four depths, none of them ours
