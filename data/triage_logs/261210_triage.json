@@ -1,0 +1,41 @@
+[
+  {
+    "bill_id": "119hres1691",
+    "score": 4,
+    "reason": "Defense authorization vehicle (H.R. 11244) bundled with FISA reauthorization (H.R. 11245) creates dual-track smokescreen potential. Authorization bills historically contain buried carve-outs, procurement shelters, and classified spending vectors; FISA rider creates regulatory capture risk for surveillance contractors. Requires kernel audit of both titles.",
+    "vectors": [
+      "defense_smokescreen: dual-bill procedure obscures scrutiny across two high-opacity domains",
+      "fiscal_bleed: military appropriations authorization with undefined 'other purposes' language",
+      "regulatory_capture: FISA Title VII reauth historically contains telecom/contractor safe harbors",
+      "classified_spending: DoD/Energy defense activities funding opacity",
+      "bundling_exploit: rules package combining defense + surveillance reduces amendment floor"
+    ],
+    "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/hres-bill/1691"
+  },
+  {
+    "bill_id": "119hr11304",
+    "score": 4,
+    "reason": "Regulatory carve-out for a specific medical device class (home ventilators) from competitive acquisition pricing. Hallmark capture pattern: exemption language that protects incumbent suppliers from price competition, shifting Medicare cost burden while framed as access/safety.",
+    "vectors": [
+      "Regulatory capture: exemption from CMS competitive bidding reduces price discovery for specific device category",
+      "Fiscal bleed: exemption likely increases Medicare DME payments vs. competitive baseline; magnitude depends on ventilator utilization volume",
+      "Market-access exploit: protects existing ventilator suppliers from price pressure, creates privileged reimbursement zone"
+    ],
+    "title": "To amend title XVIII of the Social Security Act to exclude certain home ventilators from the durable medical equipment competitive acquisition program under Medicare.",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/11304"
+  },
+  {
+    "bill_id": "119hr5508",
+    "score": 4,
+    "reason": "Title signals potential regulatory capture via PMI carve-out or exemption. 'Freedom' framing typically masks market-access exploit that benefits positioned lenders/insurers while shifting risk to borrowers or GSEs. Requires kernel audit on exemption scope and fiscal impact on FHA/Fannie/Freddie.",
+    "vectors": [
+      "regulatory_capture: PMI exemption or safe harbor benefiting specific lender class",
+      "market_access_exploit: forced acceleration of private mortgage insurance adoption",
+      "fiscal_bleed: potential GSE liability shift or deficit impact via reduced insurance requirements",
+      "geographic_tell: may benefit specific lender cohort without naming them"
+    ],
+    "title": "Mortgage Insurance Freedom Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/5508"
+  }
+]
