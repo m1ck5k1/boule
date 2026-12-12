@@ -1,0 +1,11 @@
+# HJRES231
+**Ingested:** 261212
+**Source:** https://www.congress.gov/119/bills/hjres231/BILLS-119hjres231ih.xml
+
+## Version History
+| File | Version | Date | Notes |
+|---|---|---|---|
+| `introduced.xml` | introduced | 261212 | Auto-ingested |
+
+## Related Audits
+<!-- add audit IDs here after analysis -->
