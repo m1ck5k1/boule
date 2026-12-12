@@ -1,0 +1,67 @@
+[
+  {
+    "bill_id": "119s4621",
+    "score": 5,
+    "reason": "SILVER Act is a known market-access exploit that mandates vault storage requirements under systemic risk framing, creating captive demand for specific infrastructure operators. Classic Prowler case study: regulatory capture disguised as prudential safeguarding.",
+    "vectors": [
+      "Market-access exploit: forced vault mandate creates locked-in customer base",
+      "Regulatory capture: specific infrastructure operators granted protective carve-out",
+      "Systemic risk language as UI; commercial payload as kernel",
+      "Precedent case for silver/precious metals market control"
+    ],
+    "title": "SILVER Act",
+    "url": "https://www.congress.gov/bill/119th-congress/s-bill/4621"
+  },
+  {
+    "bill_id": "119hr4502",
+    "score": 5,
+    "reason": "Title alone ('Silver Shield Act') signals potential regulatory capture or market-access exploit in precious metals sector\u2014mirrors SILVER Act H.R.8007 pattern flagged in Prowler canon. Without summary, the absence of disclosure itself warrants immediate kernel audit.",
+    "vectors": [
+      "market-access_exploit",
+      "regulatory_capture",
+      "sector-specific_carveout",
+      "missing_summary_opacity"
+    ],
+    "title": "Silver Shield Act of 2025",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/4502"
+  },
+  {
+    "bill_id": "119hres1691",
+    "score": 4,
+    "reason": "Defense authorization bundled with FISA reauthorization in single rule package\u2014classic smokescreen pattern. DOD appropriations authority combined with surveillance law renewal obscures fiscal flows and regulatory scope creep. Warrant investigation into riders, carve-outs, and emergency authority embeddings.",
+    "vectors": [
+      "Defense/DHS smokescreen: emergency supplemental mechanics and appropriations bundling",
+      "Regulatory capture: FISA reauthorization often contains safe harbors for surveillance contractors and immunity provisions",
+      "Fiscal bleed: DOD authorization without spending ceiling guardrails; potential for TGA flow manipulation",
+      "Legislative opacity: multi-bill rule packages designed to obscure individual bill scrutiny"
+    ],
+    "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/hres-bill/1691"
+  },
+  {
+    "bill_id": "119hr11354",
+    "score": 4,
+    "reason": "Mandate forcing banks into Treasury redemption services without compensation framework creates regulatory capture via forced market access and potential fiscal pass-through. 'For other purposes' language flags likely hidden riders affecting banking exemptions or liability shields.",
+    "vectors": [
+      "regulatory_capture: forced service mandate without explicit fee structure or cost allocation",
+      "market_access_exploit: compels depository institutions into Treasury infrastructure role, creating competitive moat for positioned banks",
+      "hidden_payload: 'for other purposes' suggests buried exemptions or safe harbors in full text",
+      "fiscal_bleed: potential uncompensated mandate shifts costs to depositor base"
+    ],
+    "title": "To require insured depository institutions to provide redemption services for securities issued by the Department of the Treasury, and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/11354"
+  },
+  {
+    "bill_id": "119hr11194",
+    "score": 4,
+    "reason": "Title signals entitlement preservation posture, but 'KEEP' framing (defensive rhetoric) often masks procedural carve-outs or funding redirects. No summary provided\u2014critical opacity red flag. Requires kernel audit to verify whether bill contains reconciliation riders, state-level exemptions, or fiscal gimmicks disguised as coverage maintenance.",
+    "vectors": [
+      "Entitlement erosion: potential Medicaid cuts hidden in definitional or eligibility language",
+      "Regulatory capture: possible state-flexibility carve-outs favoring high-income states",
+      "Fiscal bleed: funding mechanism unclear; may redirect TGA flows or game CBO scoring",
+      "Title-kernel mismatch: 'KEEP' framing typical of bills that preserve coverage for select cohorts while eroding base"
+    ],
+    "title": "KEEP Medicaid Coverage Act of 2026",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/11194"
+  }
+]
