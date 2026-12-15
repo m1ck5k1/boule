@@ -1,0 +1,27 @@
+[
+  {
+    "bill_id": "119hjres231",
+    "score": 4,
+    "reason": "CRA disapproval targeting CFTC prediction market rules signals regulatory capture play\u2014likely protects incumbent futures-trading interests (CME, traditional derivatives markets) against decentralized competition. Blocking 'public interest' determinations is textbook Prowler vector.",
+    "vectors": [
+      "regulatory_capture: exemption or safe harbor protecting specific financial actors",
+      "market_access_exploit: blocking new market entrants (decentralized/crypto prediction markets) via regulatory veto",
+      "lobbyst_ROI_pattern: CRA disapproval typically reflects coordinated industry pressure on low-visibility votes"
+    ],
+    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+    "url": "https://www.congress.gov/bill/119th-congress/hjres-bill/231"
+  },
+  {
+    "bill_id": "119hr11169",
+    "score": 4,
+    "reason": "Title signals potential entitlement erosion or eligibility restructuring in Medicaid's disabled adult child (DAC) category\u2014a high-value carve-out that benefits disabled children of retired/deceased workers. Prowler lens: could mask fiscal clawback, asset-test tightening, or age-phase eligibility narrowing disguised as 'modernization.'",
+    "vectors": [
+      "entitlement_erosion",
+      "regulatory_capture",
+      "eligibility_redefinition_exploit",
+      "disabled_populations_vulnerability"
+    ],
+    "title": "Disabled Adult Child Medicaid Eligibility Act of 2026",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/11169"
+  }
+]
