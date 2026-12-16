@@ -1,0 +1,28 @@
+[
+  {
+    "bill_id": "119hres1699",
+    "score": 4,
+    "reason": "Defense appropriations authorization bundled with unrelated Senate amendment (Adams Memorial Commission) via rule procedure\u2014classic smokescreen tactic. FY2027 DoD/DHS authority is core fiscal-bleed terrain; amendment coupling suggests potential rider exploitation.",
+    "vectors": [
+      "Defense/DHS smokescreen: emergency-adjacent authorization framework",
+      "Procedural capture: rule consolidates disparate bills to obscure amendment payload",
+      "Fiscal bleed: FY2027 military appropriations authority without line-item visibility",
+      "Rider risk: Adams Commission amendment suggests additional buried provisions in final text"
+    ],
+    "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/hres-bill/1699"
+  },
+  {
+    "bill_id": "119hres1691",
+    "score": 4,
+    "reason": "Defense authorization bundled with FISA reauth in single rule\u2014classic smokescreen pattern. FY2027 DOD appropriations (H.R. 11244) paired with surveillance title reauth (H.R. 11245) creates dual-track fiscal/regulatory capture risk. No summary provided limits kernel extraction, but bundling rules signal potential amendment velocity and reduced scrutiny vectors.",
+    "vectors": [
+      "Defense supplemental fiscal bleed: FY2027 DOD authorization can embed off-budget mechanisms, emergency appropriations language, or debt-limit workarounds",
+      "Regulatory capture via bundling: FISA Title VII reauth paired with defense bill reduces amendment friction; surveillance carve-outs or immunity expansions buried in procedural rule",
+      "DHS/Defense smokescreen: dual-track rule obscures individual bill scrutiny; amendment process compressed",
+      "Personnel strength provisions: military staffing language may contain hidden contractor ROI carve-outs or base-closure exemptions"
+    ],
+    "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/hres-bill/1691"
+  }
+]
