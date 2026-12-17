@@ -1,0 +1,28 @@
+[
+  {
+    "bill_id": "119hres1699",
+    "score": 4,
+    "reason": "Defense authorization bundling with procedural smokescreening (Adams Memorial rider attachment). Classic DHS/Defense fiscal vector: multi-year appropriation authorization paired with unrelated Senate amendment disposition signals potential hidden riders and budget mechanics obscuration.",
+    "vectors": [
+      "Defense/DHS smokescreens: emergency supplementals that obscure fiscal damage",
+      "Entitlement erosion: Medicaid, SNAP, CHIP, Social Security cuts hidden in reconciliation riders",
+      "Fiscal bleed: bills that expand deficits, redirect TGA flows, or game debt-limit mechanics",
+      "Bill bundling with unrelated amendments (Adams Memorial Commission) suggests potential obscured payload"
+    ],
+    "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/hres-bill/1699"
+  },
+  {
+    "bill_id": "119hr11445",
+    "score": 4,
+    "reason": "Prohibits water futures trading\u2014classic regulatory capture tell. Signals either: (1) incumbent water monopolies blocking derivative markets that would expose scarcity pricing, or (2) environmental groups weaponizing commodity law. Either way, hidden fiscal/market-access vectors merit audit.",
+    "vectors": [
+      "regulatory_capture: commodity exemption protecting incumbent water utilities from price discovery",
+      "market_access_exploit: derivative ban may entrench regional water monopolies while appearing pro-conservation",
+      "geographic_tell: 'water rights' language suggests Southwest/California lobbying footprint",
+      "follow_the_sponsor: check cosponsor ties to agricultural interests, municipal water districts, or speculative finance blockers"
+    ],
+    "title": "To amend the Commodity Exchange Act to prohibit trading of water and water rights for future delivery, and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/11445"
+  }
+]
