@@ -1,0 +1,66 @@
+[
+  {
+    "bill_id": "119hr8007",
+    "score": 5,
+    "reason": "SILVER Act (H.R. 8007) is a canonical Prowler case study: vault-mandate language wrapped in systemic-risk framing creates forced market access for positioned financial actors while imposing infrastructure costs on regional/community banks. Classic regulatory capture with fiscal bleed vectors.",
+    "vectors": [
+      "market-access exploit",
+      "regulatory capture",
+      "systemic risk smokescreen",
+      "incumbent protection via mandate"
+    ],
+    "title": "SILVER Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/8007"
+  },
+  {
+    "bill_id": "119hr37",
+    "score": 4,
+    "reason": "Constitutional debt-limit amendment is a fiscal architecture instrument with high Prowler relevance. Mechanism design determines whether it locks in austerity leverage against entitlements or creates procedural escape valves for positioned actors. No summary provided, but amendment proposals historically embed hidden fiscal/political payoffs in supermajority thresholds and enforcement triggers.",
+    "vectors": [
+      "Fiscal bleed: debt-ceiling mechanics can be weaponized to force entitlement cuts or redirect TGA flows during crisis",
+      "Regulatory capture: amendment language often contains carve-outs for specific spending categories (defense, interest payments) that protect certain budget actors",
+      "Procedural exploit: supermajority thresholds and waiver provisions create asymmetric pressure on majority coalitions"
+    ],
+    "title": "Proposing a Federal debt limit amendment to the Constitution of the United States.",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/37"
+  },
+  {
+    "bill_id": "119hr8375",
+    "score": 4,
+    "reason": "Medicare Advantage bills typically contain regulatory carve-outs for private insurers, payment mechanics that shift fiscal burden to traditional Medicare, and market-access protections. Without summary text, the title alone signals capture risk\u2014MA plans lobby heavily for favorable rate-setting and benefit flexibility rules that externalize costs onto the public pool.",
+    "vectors": [
+      "regulatory_capture: MA insurers exempted from rate review or benefit restrictions",
+      "fiscal_bleed: payment formulas that underfund traditional Medicare to subsidize private plans",
+      "market_access: rules that force beneficiary migration toward private alternatives",
+      "entitlement_erosion: benefit restrictions or cost-shifting mechanisms hidden in 'improvement' language"
+    ],
+    "title": "Medicare Advantage Improvement Act of 2026",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/8375"
+  },
+  {
+    "bill_id": "119s5983",
+    "score": 4,
+    "reason": "Regulatory capture signal: exemption carved from broker definition for 'registered representative-owned personal services entity' (undefined term) creates safe harbor for specific actor class to operate outside SEC oversight. Classic Prowler pattern\u2014systemic rule relaxed via entity-class exemption.",
+    "vectors": [
+      "regulatory_carve-out: broker definition exemption for unstated entity type",
+      "regulatory_capture: creates safe harbor enabling SEC-exempt securities operations",
+      "market_access_exploit: positioned insiders (registered reps) gain unregulated access to retail customer flows",
+      "opacity_signal: 'for other purposes' language suggests payload beyond stated exemption"
+    ],
+    "title": "A bill to amend the Securities Exchange Act of 1934 to provide an exemption from the definition of a broker for a certain registered representative-owned personal services entity, and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/s-bill/5983"
+  },
+  {
+    "bill_id": "119s6000",
+    "score": 4,
+    "reason": "Market-access exploit vector: prohibitionist framing ('for other purposes') masks potential regulatory capture\u2014either protecting incumbent water monopolies from commoditization pressure, or establishing government carve-out for future water futures markets. Commodity derivatives prohibition is rare; language warrants kernel audit.",
+    "vectors": [
+      "market-access exploit: who benefits from blocking water derivatives (incumbent utilities vs. speculators)?",
+      "regulatory capture: 'for other purposes' rider language suggests hidden carve-outs or exemptions",
+      "geographic tell: water rights restrictions often map to specific regional agricultural/energy constituencies",
+      "fiscal bleed: potential TGA redirect if bill establishes government water-trading authority"
+    ],
+    "title": "A bill to amend the Commodity Exchange Act to prohibit trading of water and water rights for future delivery, and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/s-bill/6000"
+  }
+]
