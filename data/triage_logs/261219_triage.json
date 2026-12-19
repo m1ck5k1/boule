@@ -1,0 +1,65 @@
+[
+  {
+    "bill_id": "119s5922",
+    "score": 5,
+    "reason": "CRITICAL. 'SECURED and IMPROVED' framing signals entitlement restructuring\u2014likely contains benefit-cut mechanics, payroll-tax hikes, or means-testing riders disguised as solvency repair. Matches Prowler priority #4 (entitlement erosion) and potentially #5 (fiscal smoke-screen).",
+    "vectors": [
+      "Entitlement erosion: Social Security benefit cuts or eligibility restrictions masked by solvency language",
+      "Fiscal redirection: payroll-tax threshold changes that shift burden to lower-income cohorts",
+      "Hidden riders: potential Medicaid/SNAP carve-outs or CPI-adjustment mechanics buried in reconciliation-style language",
+      "Geographic tells: potential differential impact on Social Security-dependent regions coded as 'demographic adjustment'"
+    ],
+    "title": "Social Security SECURED and IMPROVED Act",
+    "url": "https://www.congress.gov/bill/119th-congress/s-bill/5922"
+  },
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title signals regulatory capture audit opportunity. 'Systemic Risk Authority' + 'Transparency' framing typically masks either: (a) exemptions for TBTF actors from stress-test rigor, or (b) jurisdictional carve-outs that concentrate authority while claiming oversight. Requires kernel inspection on which agencies lose/gain SRA authority and what 'transparency' thresholds become safe harbors.",
+    "vectors": [
+      "regulatory capture via exemption or safe harbor language",
+      "redistribution of financial oversight authority to positioned actors",
+      "transparency theater obscuring actual risk-concentration mechanisms",
+      "TBTF institution carve-outs from systemic risk rules"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  },
+  {
+    "bill_id": "119hjres230",
+    "score": 4,
+    "reason": "High-signal disapproval resolution targeting CFTC prediction market rules. Classic regulatory capture pattern: resolution weaponizes CRA to block agency guardrails, likely enabling specific financial actors (derivatives traders, prediction market platforms) to operate with reduced disclosure/custody requirements under public-interest rhetoric inversion.",
+    "vectors": [
+      "regulatory_capture: CRA used to nullify consumer protection guardrails in derivatives/prediction market space",
+      "market_access_exploit: resolution removes friction blocking fintech prediction platforms from retail access",
+      "agency_defunding_via_procedure: demonstrates how disapprovals function as stealth deregulation without fiscal score"
+    ],
+    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+    "url": "https://www.congress.gov/bill/119th-congress/hjres-bill/230"
+  },
+  {
+    "bill_id": "119hjres231",
+    "score": 4,
+    "reason": "Congressional Review Act disapproval targeting CFTC prediction market rule\u2014classic regulatory capture play. Rule likely expands CFTC authority over nascent prediction-market sector; disapproval protects positioned incumbents (financial platforms, derivatives traders) from oversight expansion.",
+    "vectors": [
+      "Regulatory capture: exemption/carve-out disguised as rule disapproval",
+      "Market-access exploit: blocking regulator expansion protects insider-positioned actors in prediction/derivatives space",
+      "CRA weaponization: using procedural tool to kill rule without substantive legislative debate"
+    ],
+    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+    "url": "https://www.congress.gov/bill/119th-congress/hjres-bill/231"
+  },
+  {
+    "bill_id": "119hres1699",
+    "score": 4,
+    "reason": "Defense authorization bill with classic smokescreen structure: wraps military appropriations (fiscal bleed vector) with unrelated Senate amendment disposition (H.R. 2306 memorial commission). Multi-year defense authorization bills historically contain carve-outs, contractor protections, and classified spending artifacts. The rule itself signals legislative bundling\u2014common vector for burying fiscal or regulatory payloads.",
+    "vectors": [
+      "Defense/DHS smokescreen: emergency-adjacent appropriations bundled with procedural amendments",
+      "Fiscal bleed: multi-year military appropriations with no headline deficit language",
+      "Regulatory capture: defense contractor safe harbors typically embedded in NDAA reauth language",
+      "Legislative bundling: unrelated Senate amendment (Adams Memorial Commission) attached to major authorization\u2014suggests logroll or obscured payload"
+    ],
+    "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/hres-bill/1699"
+  }
+]
