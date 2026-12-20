@@ -1,0 +1,27 @@
+[
+  {
+    "bill_id": "119s5922",
+    "score": 5,
+    "reason": "Title language ('SECURED and IMPROVED') is classic regulatory capture framing for entitlement restructuring. Without summary provided, the absence of detail itself is a red flag\u2014suggests either drafting-phase opacity or intentional vagueness pending lobbyist input. High probability this contains benefit-formula changes, eligibility tightening, or actuarial gating masked as stabilization.",
+    "vectors": [
+      "Entitlement erosion: Social Security benefit cuts or eligibility restructuring hidden in 'solvency' language",
+      "Regulatory capture: Likely contains carve-outs or phase-in mechanics protecting high-income cohorts",
+      "Fiscal geometry: Potential debt-limit arbitrage via payroll-tax re-allocation or trust-fund mechanics",
+      "Missing transparency: Absence of summary is itself an exploit indicator\u2014full bill text audit required immediately"
+    ],
+    "title": "Social Security SECURED and IMPROVED Act",
+    "url": "https://www.congress.gov/bill/119th-congress/s-bill/5922"
+  },
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title language ('Systemic Risk Authority') mirrors SILVER Act pattern\u2014regulatory mandate framed as risk mitigation that likely creates market-access carve-outs or exemptions for positioned financial actors. Transparency framing is classic UI obfuscation for kernel payload redistribution.",
+    "vectors": [
+      "regulatory_capture: 'Systemic Risk Authority' authority designation may exempt specific financial institutions from existing constraints",
+      "market_access_exploit: 'Transparency' mandate could force disclosure requirements that disproportionately burden competitors while exempting designated actors",
+      "fiscal_bleed: potential expansion of Federal Reserve or Treasury emergency lending authorities without debt-limit triggering"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  }
+]
