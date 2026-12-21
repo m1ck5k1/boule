@@ -1,0 +1,14 @@
+[
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title signals regulatory architecture audit. 'Systemic Risk Authority' + 'Transparency' framing typical of bills that either expand regulatory capture via formalized exemptions, or obscure Treasury/Federal Reserve fiscal flows as 'systemic risk management.' Requires kernel inspection.",
+    "vectors": [
+      "regulatory_capture: undefined SRA mandate likely creates safe harbor for systemically important financial actors",
+      "fiscal_bleed: potential TGA redirection or emergency funding authorities hidden in systemic risk protocols",
+      "market_access_exploit: transparency requirement may formalize asymmetric information access for positioned players"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  }
+]
