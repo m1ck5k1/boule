@@ -1,0 +1,14 @@
+[
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title signals regulatory architecture intervention. 'Systemic Risk Authority' + 'Transparency' framing typically masks either: (a) carve-outs for TBTF institutions from stress-testing or capital requirements, or (b) information asymmetry plays that benefit positioned market actors. Requires kernel audit.",
+    "vectors": [
+      "regulatory_capture",
+      "TBTF_safe_harbor_mechanics",
+      "financial_system_exemption_language"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  }
+]
