@@ -1,0 +1,81 @@
+[
+  {
+    "bill_id": "119hr8206",
+    "score": 5,
+    "reason": "Continuing appropriations vehicle for DHS is a classic smokescreen pattern for fiscal damage and regulatory carve-outs. 'Further Additional' language signals layered amendments and potential emergency supplemental mechanics that obscure the actual payload.",
+    "vectors": [
+      "Defense/DHS smokescreen: emergency-adjacent appropriations language enabling opaque funding flows",
+      "Fiscal bleed: continuing resolutions are mechanisms for deficit expansion and TGA redirection without explicit budget reconciliation",
+      "Regulatory capture: DHS appropriations historically contain carve-outs for specific contractors and enforcement exemptions",
+      "Budget mechanics exploit: 'Further Additional' suggests amendment stacking that bypasses standard appropriations scrutiny"
+    ],
+    "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/8206"
+  },
+  {
+    "bill_id": "119hr7148",
+    "score": 5,
+    "reason": "Omnibus appropriations bill requires immediate full audit for fiscal bleed vectors, rider-based regulatory capture, and hidden commercial carve-outs. High-probability for entitlement erosion, defense smokescreen language, and market-access exploits buried in must-pass legislation.",
+    "vectors": [
+      "Fiscal bleed: TGA redirects and deficit mechanics in omnibus context",
+      "Regulatory capture: exemptions and safe harbors embedded in riders",
+      "Defense/DHS smokescreens: emergency language masking fiscal damage",
+      "Entitlement erosion: SNAP, Medicaid, CHIP riders in reconciliation context",
+      "Market-access exploits: carve-outs for positioned corporate actors",
+      "Geographic tells: funding allocation language encoding constituency benefit"
+    ],
+    "title": "Consolidated Appropriations Act, 2026",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/7148"
+  },
+  {
+    "bill_id": "119hr7147",
+    "score": 5,
+    "reason": "Continuing appropriations bill with DHS scope = canonical smokescreen vector. Title structure ('Further Additional') suggests deficit mechanics manipulation and potential rider-stacking for regulatory carve-outs or market-access provisions buried in must-pass language.",
+    "vectors": [
+      "Defense/DHS smokescreen: emergency-framed appropriations obscure fiscal damage",
+      "Continuing resolution mechanics: enables fiscal bleed via baseline inflation without explicit reauthorization scrutiny",
+      "Likely hidden riders: 'Further Additional' phrasing suggests layered amendments targeting specific agencies or contractors",
+      "Regulatory capture risk: DHS bills historically package exemptions for surveillance/border-tech vendors"
+    ],
+    "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/7147"
+  },
+  {
+    "bill_id": "119s5922",
+    "score": 5,
+    "reason": "CRITICAL. Title-kernel mismatch: 'SECURED and IMPROVED' typically masks benefit cuts or eligibility tightening. Social Security reform bills using 'security' framing have historically bundled FRA increases, means-testing, or COLA reductions as solvency fixes\u2014transferring fiscal burden from payroll tax reform to beneficiaries.",
+    "vectors": [
+      "Entitlement erosion: Social Security benefit structure modification likely",
+      "Fiscal bleed: Reframing of unfunded liability onto individual accounts or reduced schedules",
+      "Regulatory capture: Likely carve-outs for high-income or specific occupational classes",
+      "Geographic tells: 'IMPROVED' language often disguises regional redistribution via means-testing thresholds"
+    ],
+    "title": "Social Security SECURED and IMPROVED Act",
+    "url": "https://www.congress.gov/bill/119th-congress/s-bill/5922"
+  },
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title signals regulatory architecture intervention. 'Systemic Risk Authority' + 'Transparency' framing typically masks either market-access carve-outs for positioned players or jurisdictional capture that weakens oversight consolidation. Requires kernel audit.",
+    "vectors": [
+      "Regulatory capture: potential exemptions or safe harbors embedded in 'transparency' mandate language",
+      "Market-access exploit: possible restrictions on who qualifies as systemic risk authority, favoring incumbent financial players",
+      "Jurisdiction fragmentation: may dilute federal oversight concentration, creating regulatory arbitrage vectors"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  },
+  {
+    "bill_id": "119hr8595",
+    "score": 4,
+    "reason": "Defense/DHS supplemental with 'and for other purposes' catch-all language signals potential fiscal bleed vectors and rider exploitation. Multi-year appropriations (through FY2027) create leverage points for regulatory capture or entitlement riders buried in must-pass legislation.",
+    "vectors": [
+      "Defense/DHS smokescreen: emergency-flavored appropriations language masks potential non-security fiscal redirects",
+      "Catch-all rider vector: 'and for other purposes' language historically used to nest unrelated commercial carve-outs and exemptions",
+      "Multi-year appropriations lock: FY2027 scope creates path dependency for subsequent budget gimmicks and TGA reallocation",
+      "State Department funding: State Dept programs often contain foreign aid flows to positioned vendors and diplomatic-access arbitrage"
+    ],
+    "title": "Making appropriations for national security, Department of State, and related programs for the fiscal year ending September 30, 2027, and for other purposes.",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/8595"
+  }
+]
