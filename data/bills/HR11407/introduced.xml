@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="billres.xsl"?>
+<!DOCTYPE bill PUBLIC "-//US Congress//DTDs/bill.dtd//EN" "bill.dtd">
+<bill bill-stage="Introduced-in-House" dms-id="H19F2380F047F436982CE7DDB065F56F9" public-private="public" key="H" bill-type="olc"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dublinCore>
+<dc:title>119 HR 11407 IH: Social Security Overpayment Fairness Act</dc:title>
+<dc:publisher>U.S. House of Representatives</dc:publisher>
+<dc:date>2026-12-14</dc:date>
+<dc:format>text/xml</dc:format>
+<dc:language>EN</dc:language>
+<dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+</dublinCore>
+</metadata>
+<form>
+<distribution-code display="yes">I</distribution-code><congress display="yes">119th CONGRESS</congress><session display="yes">2d Session</session><legis-num display="yes">H. R. 11407</legis-num><current-chamber>IN THE HOUSE OF REPRESENTATIVES</current-chamber><action display="yes"><action-date date="20261214">December 14, 2026</action-date><action-desc><sponsor name-id="L000596">Mrs. Luna</sponsor> introduced the following bill; which was referred to the <committee-name committee-id="HWM00">Committee on Ways and Means</committee-name></action-desc></action><legis-type>A BILL</legis-type><official-title display="yes">To amend title II of the Social Security Act to place limitations on recovery of overpayments.</official-title></form><legis-body id="HFB85BF2381CD4DFDB956C4386F563DE4" style="OLC"> 
+<section id="HD132947E606E4B8A8296816CA968C8F5" section-type="section-one"><enum>1.</enum><header>Short title</header>
+ <text display-inline="no-display-inline">This Act may be cited as the <quote><short-title>Social Security Overpayment Fairness Act</short-title></quote>.</text></section>
+<section id="H24CCEB762F9C4F5AA903C190B666926D"><enum>2.</enum><header>Limitations on recovery of overpayments</header> 
+<subsection id="H45EB1D99031E42AC8BF3B56382FDA93B"><enum>(a)</enum><header>Time period for recovery of old-Age benefits</header><text>Section 204(a)(1)(A) of the Social Security Act (<external-xref legal-doc="usc" parsable-cite="usc/42/404">42 U.S.C. 404(a)(1)(A)</external-xref>) is amended—</text> <paragraph id="H26D24E6A61CE4EC8A7A04FD406900FD4"><enum>(1)</enum><text>by striking <quote>With respect</quote> and inserting <quote><header-in-text level="clause" style="OLC"><enum-in-header>(i)</enum-in-header></header-in-text> With respect</quote>; and</text></paragraph> 
+<paragraph id="H8B9EBA098FAD40919B78A5077FFF80BD"><enum>(2)</enum><text>by adding at the end the following:</text> <quoted-block style="OLC" id="H56FAF15F367248EE98E38CB3CD7CCF94" display-inline="no-display-inline"> <clause id="H38A483763EC44BBBAF7BF817681A650A" indent="up2"> <enum>(ii)</enum> <text display-inline="yes-display-inline">In any case in which the Commissioner finds that more than the correct amount of payment has been made to a person after such person attained early retirement age or while such person is entitled to a benefit under section 223, recovery from such overpaid person, or from any other person on the basis of the wages and self-employment income which were the basis of the payment to the overpaid person, of such overpayment may not be made unless the Commissioner demonstrates that the overpayment was not the result of an error on the part of the Commissioner.</text>
+                        </clause><after-quoted-block>.</after-quoted-block></quoted-block></paragraph></subsection> 
+<subsection id="HC15F09581D3047FAA64C080990EB6049"><enum>(b)</enum><header>Effective date</header><text>The amendments made by this Act shall apply to overpayments under title II of the Social Security Act that are outstanding on or after the date of enactment of this Act.</text></subsection></section> </legis-body></bill>
+

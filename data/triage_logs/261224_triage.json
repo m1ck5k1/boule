@@ -1,0 +1,41 @@
+[
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title signals regulatory capture audit flag: 'Systemic Risk Authority' language echoes post-2008 FSOC/Dodd-Frank carve-out patterns. Transparency acts often mask exemption-bundling or redefine reporting thresholds to favor positioned financial actors. Requires kernel inspection of authority scope, exemption definitions, and reporting safe harbors.",
+    "vectors": [
+      "regulatory_capture: authority scope redefinition",
+      "market_access_exploit: systemic risk threshold gaming",
+      "fiscal_bleed: potential TGA flow rerouting via authority discretion",
+      "lobbyist_ROI: post-2008 FSOC exemption precedent"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  },
+  {
+    "bill_id": "119hjres117",
+    "score": 4,
+    "reason": "Emergency declaration mechanics are classic fiscal-bleed and executive-discretion vectors. July 2025 date suggests post-election supplemental authority claim; likely obscures defense/DHS spending or debt-limit workaround buried in emergency-powers invocation.",
+    "vectors": [
+      "defense/DHS smokescreen",
+      "fiscal bleed via emergency supplemental",
+      "executive discretion exploit",
+      "debt-limit mechanics"
+    ],
+    "title": "Relating to a national emergency by the President on July 30, 2025.",
+    "url": "https://www.congress.gov/bill/119th-congress/hjres-bill/117"
+  },
+  {
+    "bill_id": "119hr11407",
+    "score": 4,
+    "reason": "Title framing suggests debt-recovery mechanics against beneficiaries; likely contains aggressive recoupment language that functions as de facto benefit erosion. Requires immediate kernel audit for overpayment clawback thresholds, administrative burden asymmetries, and fiscal flow redirects.",
+    "vectors": [
+      "entitlement_erosion",
+      "fiscal_bleed",
+      "beneficiary_liability_shift",
+      "administrative_capture"
+    ],
+    "title": "Social Security Overpayment Fairness Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/11407"
+  }
+]
