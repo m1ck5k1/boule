@@ -1,0 +1,14 @@
+[
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title signals regulatory architecture manipulation\u2014'Systemic Risk Authority' framing typically masks jurisdictional carve-outs or exemptions that benefit positioned financial actors. Without summary text, the 'Transparency Act' label is a classic UI/Kernel inversion: transparency bills often *restrict* disclosure or create safe harbors under appearance of openness.",
+    "vectors": [
+      "regulatory_capture: 'Systemic Risk Authority' language often precedes exemptions from stress-testing, capital, or disclosure regimes for specific asset classes or institution types",
+      "market_access_exploit: potential mandate carve-out or threshold exemption that opens controlled markets to positioned insiders under systemic-risk cover",
+      "jurisdictional_arbitrage: 'transparency' framing may obscure shifts in regulatory authority away from primary regulators to new bodies with weaker enforcement"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  }
+]

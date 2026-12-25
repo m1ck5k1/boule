@@ -3,6 +3,7 @@
 **Source:** https://www.congress.gov/119/bills/hr3716/BILLS-119hr3716ih.xml
 
 ## Version History
+| `introduced.xml` | introduced | 261225 | Auto-ingested |
 | `introduced.xml` | introduced | 261224 | Auto-ingested |
 | `introduced.xml` | introduced | 261223 | Auto-ingested |
 | `introduced.xml` | introduced | 261222 | Auto-ingested |
