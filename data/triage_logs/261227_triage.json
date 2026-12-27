@@ -1,0 +1,14 @@
+[
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title signals regulatory capture audit potential. 'Systemic Risk Authority' + 'Transparency' framing typically masks either: (a) exemption carve-outs for specific financial actors from oversight, or (b) obfuscation of emergency fiscal authority mechanisms. Requires kernel extraction.",
+    "vectors": [
+      "regulatory_capture: systemic risk language historically used to shield major institutions from scrutiny",
+      "fiscal_authority: potential TGA/emergency spending mechanism redefinition",
+      "market_access_exploit: possible safe harbor creation for positioned financial actors"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  }
+]
