@@ -1,0 +1,14 @@
+[
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title signals regulatory architecture intervention. 'Systemic Risk Authority' language typically conceals carve-outs or exemptions for financial actors; 'Transparency' framing often precedes safe-harbor creation or authority neutering. Requires kernel audit.",
+    "vectors": [
+      "Regulatory capture: potential exemptions or safe harbors embedded in systemic risk definitional language",
+      "Financial actor positioning: bill may redefine systemic risk thresholds to exclude specific market participants",
+      "Authority erosion: 'transparency' mandate could functionally constrain regulatory agencies' discretion"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  }
+]
