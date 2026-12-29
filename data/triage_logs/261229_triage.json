@@ -1,0 +1,14 @@
+[
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title signals regulatory architecture intervention. 'Systemic Risk Authority' language typically masks jurisdictional carve-outs or exemptions that isolate specific financial actors from oversight. Requires kernel audit to identify which actors gain safe-harbor status or reduced reporting burdens.",
+    "vectors": [
+      "regulatory_capture",
+      "market_access_exploit",
+      "exemption_mapping"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  }
+]
