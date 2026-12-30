@@ -1,0 +1,28 @@
+[
+  {
+    "bill_id": "119hjres72",
+    "score": 5,
+    "reason": "Emergency declaration mechanics are prime fiscal exploit vectors\u2014expansive executive authority to redirect TGA flows, suspend procurement rules, and bypass appropriations guardrails. February 2025 timing suggests post-election emergency authority play with potential defense/DHS smokescreen for fiscal damage.",
+    "vectors": [
+      "Emergency appropriations/TGA redirection outside standard budget process",
+      "Executive authority to waive procurement and regulatory requirements",
+      "Potential defense/DHS smokescreen for fiscal reallocation",
+      "Debt-limit mechanics circumvention via emergency supplementals",
+      "No summary provided\u2014opacity itself is a Prowler tell"
+    ],
+    "title": "Relating to a national emergency by the President on February 1, 2025.",
+    "url": "https://www.congress.gov/bill/119th-congress/hjres-bill/72"
+  },
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title signals regulatory capture audit potential: 'Systemic Risk Authority' language often masks carve-outs for large financial actors. Without summary, high uncertainty, but framework language ('Transparency Act') frequently obscures exemptions or safe harbors for positioned institutions.",
+    "vectors": [
+      "Regulatory capture: 'Systemic Risk Authority' may define exemptions favoring large banks or hedge funds",
+      "Market-access exploit: potential safe harbor or threshold mechanics that protect specific actors from oversight",
+      "Transparency inversion: bills titled 'Transparency Act' often contain opaque carve-outs in definitional sections"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  }
+]
