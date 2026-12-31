@@ -1,0 +1,27 @@
+[
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title signals regulatory capture audit opportunity: 'Systemic Risk Authority' framing often precedes carve-outs or safe harbors for financial actors. Transparency acts frequently contain exemptions disguised as oversight, and the lack of summary suggests obfuscated payload.",
+    "vectors": [
+      "Regulatory capture: 'Systemic Risk Authority' mandate likely contains exemptions for specific financial institutions",
+      "Market-access exploit: Transparency requirements may function as barrier-to-entry for competitors while grandfathering incumbents",
+      "Definition laundering: vague 'systemic risk' language may enable selective enforcement or regulatory arbitrage"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  },
+  {
+    "bill_id": "119hr11582",
+    "score": 4,
+    "reason": "SNAP staffing bill signals potential entitlement erosion vector. 'Flexibility' language in means-tested benefits administration typically precedes workload reduction, eligibility gatekeeping, or agency capacity cuts that functionally contract benefit access without formal statutory cuts.",
+    "vectors": [
+      "entitlement_erosion",
+      "administrative_capacity_reduction",
+      "eligibility_gatekeeping_infrastructure",
+      "means_tested_benefit_access_contraction"
+    ],
+    "title": "SNAP Staffing Flexibility Act of 2026",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/11582"
+  }
+]
