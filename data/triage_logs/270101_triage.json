@@ -1,0 +1,15 @@
+[
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title signals regulatory capture redefinition: any bill reframing 'systemic risk' authority likely contains carve-outs for specific financial actors or exemptions from existing oversight. The transparency framing is classic Trojan\u2014often masks who gets exempted from disclosure.",
+    "vectors": [
+      "regulatory_capture: redefinition of systemic risk authority scope",
+      "safe_harbor_risk: transparency language may conceal exemptions",
+      "financial_actor_protection: potential carve-outs for systemically important institutions",
+      "fiscal_bleed: altered regulatory framework could reduce enforcement cost-recovery"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  }
+]
