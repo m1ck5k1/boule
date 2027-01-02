@@ -1,0 +1,14 @@
+[
+  {
+    "bill_id": "119hr3716",
+    "score": 4,
+    "reason": "Title flags regulatory authority expansion ('Systemic Risk Authority') paired with transparency demand\u2014classic capture signal. Likely audit of Fed/Treasury/SEC powers; transparency bills often precede exemption carve-outs or authority guttering that benefits specific market actors.",
+    "vectors": [
+      "regulatory_capture: systemic risk authority scope/exemption definitions",
+      "market_access: potential Fed/Treasury operational constraints that enable insider positioning",
+      "fiscal_bleed: authority redefinition could affect emergency liquidity deployment and TGA flows"
+    ],
+    "title": "Systemic Risk Authority Transparency Act",
+    "url": "https://www.congress.gov/bill/119th-congress/hr-bill/3716"
+  }
+]
